@@ -1,0 +1,11 @@
+name: eb_jepa
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - -e .
+      - mcap
+      - mcap-ros2-support
+      - rosbags

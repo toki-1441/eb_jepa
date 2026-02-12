@@ -1,4 +1,16 @@
 # EB-JEPA specific stuff
+/data/
+/runs/
+/checkpoints/
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+*.mcap
+*.db3
+*.sqlite3
+/toolkit/**/tmp/
+
 /datasets/
 __pycache__/**
 jepa_decoder.pth
